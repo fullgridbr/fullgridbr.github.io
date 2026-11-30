@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holiday Run | FULL GRID</title>
+<meta name="description" content="Streetwear brasileiro para quem vive o automobilismo. Conheça nossas coleções autorais e vista histórias que vão além da pista. 10% OFF na primeira compra.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FULL GRID — Streetwear inspirado no automobilismo">
+<meta property="og:description" content="Estampas autorais que eternizam histórias do automobilismo. Produção sob demanda.">
+<meta property="og:image" content="https://jwal28.github.io/fullgrid/img/og-share.jpg">
+<meta property="og:url" content="https://jwal28.github.io/fullgrid/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F5F3EE">
+<link rel="icon" href="../img/logo-dark.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://cdn.youdraw.com.br">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,800;1,700;1,900&family=Space+Grotesk:wght@400;500;700&family=Space+Mono&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F5F3EE;--ink:#0A0A0A;--cy:#5FD8E0;--cy2:#2FC4CF;--g:#77756F;--line:#DEDBD3;--w:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 'Space Grotesk',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+.h{font-family:'Barlow Condensed',sans-serif;font-weight:900;font-style:italic;text-transform:uppercase;line-height:.92;letter-spacing:.5px}
+.eyebrow{font-family:'Space Mono',monospace;font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--g)}
+.eyebrow b{color:var(--cy2);font-weight:400}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--w);padding:15px 26px;font:700 14px 'Space Grotesk';letter-spacing:1.5px;text-transform:uppercase;border:2px solid var(--ink);transition:.2s}
+.btn:hover{background:var(--cy);color:var(--ink);border-color:var(--cy)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--w)}
+section{padding:72px 0}
+.sh{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;margin-bottom:32px;flex-wrap:wrap}
+.sh h2{font-size:clamp(40px,7vw,76px)}
+.sh p{max-width:420px;color:var(--g)}
+/* bar */
+.bar{background:var(--ink);color:var(--w);text-align:center;font:500 13px 'Space Grotesk';letter-spacing:1.5px;text-transform:uppercase;padding:10px 16px}
+.bar b{color:var(--cy)}
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(245,243,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo img{height:38px;width:auto}
+.menu{display:flex;gap:26px;font-size:14px;font-weight:500}
+.menu a:hover{color:var(--cy2)}
+.nav .btn{padding:10px 18px;font-size:12px}
+.burger{display:none;background:none;border:0;width:40px;height:40px;cursor:pointer}
+.burger span{display:block;height:2px;background:var(--ink);margin:6px 8px}
+@media(max-width:900px){.menu{position:fixed;inset:66px 0 auto 0;flex-direction:column;background:var(--bg);padding:24px 20px;gap:18px;font-size:20px;border-bottom:1px solid var(--line);transform:translateY(-130%);visibility:hidden;transition:.3s;z-index:-1}.menu.open{transform:none;visibility:visible}.burger{display:block}.nav .btn{display:none}}
+/* hero */
+.hero{position:relative;padding:0;overflow:hidden}
+.hero picture img{width:100%;height:min(86vh,820px);object-fit:cover;object-position:right center}
+.hero .in{position:absolute;inset:0;display:flex;align-items:center}
+.hero .tx{max-width:430px}.hero:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(245,243,238,.92) 0,rgba(245,243,238,.75) 30%,transparent 52%);pointer-events:none}.hero .in{z-index:2}.hero .in .wrap{width:100%}
+.hero h1{font-size:clamp(54px,7vw,96px);margin:14px 0 16px}
+.hero h1 em{color:var(--cy2);font-style:italic}
+.hero .sub{font-size:18px;max-width:420px;margin-bottom:26px}
+.hero .from{margin-top:14px;font:400 13px 'Space Mono';color:var(--g)}
+@media(max-width:760px){.hero:after{display:none}.hero picture img{height:auto;aspect-ratio:4/5;object-position:center}.hero .in{position:static;display:block;padding:28px 20px 8px}.hero h1{font-size:56px}}
+/* marquee */
+.mq{border-block:1px solid var(--ink);overflow:hidden;white-space:nowrap;background:var(--w)}
+.mq div{display:inline-block;animation:mq 32s linear infinite;font:italic 900 26px 'Barlow Condensed';text-transform:uppercase;padding:12px 0}
+.mq span{margin:0 22px}.mq i{color:var(--cy2);font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+.card{position:relative;display:block}
+.ph{background:var(--w);aspect-ratio:1;overflow:hidden}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .ph img,.rc:hover .ph img{transform:scale(1.05)}
+.tag{position:absolute;top:10px;left:10px;background:var(--cy);font:700 11px 'Space Grotesk';letter-spacing:1px;text-transform:uppercase;padding:4px 8px}
+.ct{font-weight:700;font-size:15px;margin-top:12px;line-height:1.25}
+.cs{font-size:13px;color:var(--g)}
+.cp{font:400 13px 'Space Mono';margin-top:4px}
+.more{text-align:center;margin-top:36px}
+/* radio */
+.radio{background:var(--ink);color:var(--w)}
+.radio .eyebrow,.radio .sh p{color:#A9A69E}
+.rs{display:grid;grid-auto-flow:column;grid-auto-columns:260px;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:18px;scrollbar-color:var(--cy) #222}
+.rc{scroll-snap-align:start;position:relative}
+.rc .ph{background:#161616}
+.rn{position:absolute;top:10px;right:12px;font:italic 900 34px 'Barlow Condensed';color:transparent;-webkit-text-stroke:1.5px var(--cy)}
+.rq{font:italic 800 21px/1.05 'Barlow Condensed';text-transform:uppercase;margin-top:12px}
+.rl{font:400 12px 'Space Mono';color:#A9A69E;margin-top:6px}
+.radio .btn{background:var(--cy);color:var(--ink);border-color:var(--cy)}
+.radio .btn:hover{background:var(--w);border-color:var(--w)}
+/* collections */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.col{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;background:var(--w)}
+.col:nth-child(1){grid-column:span 2;aspect-ratio:auto}
+.col img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.col:hover img{transform:scale(1.04)}
+.cov{position:absolute;left:0;right:0;bottom:0;padding:22px;background:linear-gradient(transparent,rgba(10,10,10,.82));color:var(--w)}
+.cov h3{font:italic 900 34px/.95 'Barlow Condensed';text-transform:uppercase}
+.cov p{font-size:14px;opacity:.9;margin:4px 0 8px}
+.cov span{font:700 12px 'Space Grotesk';letter-spacing:1.5px;text-transform:uppercase;color:var(--cy)}
+.col.txt{background:var(--ink)}
+.col.txt .cov{background:none}
+.stripes{position:absolute;inset:0;background:repeating-linear-gradient(-55deg,transparent 0 22px,rgba(95,216,224,.16) 22px 24px),linear-gradient(135deg,#0A0A0A,#1d1d1d)}
+.col.txt:nth-child(5) .stripes{background:repeating-linear-gradient(90deg,transparent 0 30px,rgba(255,255,255,.08) 30px 31px),repeating-linear-gradient(0deg,transparent 0 30px,rgba(255,255,255,.08) 30px 31px),#111}
+@media(max-width:900px){.cols{grid-template-columns:1fr 1fr;gap:10px}.col:nth-child(1){grid-column:span 2;aspect-ratio:4/5}.cov{padding:14px}.cov h3{font-size:24px}.cov p{font-size:12px}}
+/* season */
+.s1{display:grid;grid-template-columns:1.1fr 1fr;gap:40px;align-items:center}
+.s1 .gimg{background:var(--w);border:1px solid var(--line)}
+.drs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+.dr{background:var(--w);border-top:4px solid var(--tc);padding:18px 16px;position:relative}
+.dn{font:italic 900 52px/1 'Barlow Condensed';color:var(--tc)}
+.dnm{font-weight:700;margin-top:6px}
+.dtm{font-size:12px;color:var(--g)}
+.dnk{font:italic 700 18px 'Barlow Condensed';text-transform:uppercase;margin-top:8px}
+.soon{position:absolute;top:14px;right:14px;font:400 10px 'Space Mono';letter-spacing:1px;text-transform:uppercase;border:1px solid var(--ink);padding:2px 6px}
+@media(max-width:900px){.s1{grid-template-columns:1fr;gap:24px}.drs{grid-template-columns:1fr 1fr;gap:10px}.dn{font-size:42px}}
+/* how */
+.how{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.steps{counter-reset:s;display:grid;gap:22px;margin-top:26px}
+.st{display:grid;grid-template-columns:56px 1fr;gap:14px;border-top:1px solid var(--line);padding-top:18px}
+.st:before{counter-increment:s;content:"0" counter(s);font:italic 900 40px/1 'Barlow Condensed';color:var(--cy2)}
+.st h4{font-size:18px}.st p{color:var(--g);font-size:15px}
+@media(max-width:900px){.how{grid-template-columns:1fr;gap:28px}}
+/* story */
+.story{background:var(--w)}
+.story .in{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story h2{font-size:clamp(40px,6vw,68px);margin:12px 0 22px}
+.story p{margin-bottom:14px;font-size:17px}
+.story .sig{font:400 13px 'Space Mono';color:var(--g);margin-top:18px}
+@media(max-width:900px){.story .in{grid-template-columns:1fr;gap:28px}}
+/* community */
+.comm{text-align:center}
+.comm h2{font-size:clamp(46px,9vw,110px)}
+.comm h2 i{color:var(--cy2)}
+.comm p{color:var(--g);margin:14px auto 26px;max-width:460px}
+/* footer */
+footer{background:var(--ink);color:#CFCBC2;padding:56px 0 28px;font-size:14px}
+.ft{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px}
+footer h5{font:700 12px 'Space Grotesk';letter-spacing:2px;text-transform:uppercase;color:var(--w);margin-bottom:14px}
+footer li{list-style:none;margin-bottom:8px}
+footer a:hover{color:var(--cy)}
+.fb{border-top:1px solid #2a2a2a;margin-top:40px;padding-top:20px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font:400 12px 'Space Mono';color:#8b877f}
+@media(max-width:760px){.ft{grid-template-columns:1fr 1fr}.ft>div:first-child{grid-column:span 2}}
+.cpage{padding-top:40px}.crumb{font-size:13px;color:var(--g);margin-bottom:18px}.crumb a{text-decoration:underline}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+.pc .ph{position:relative}.radio .pc .ph{background:#161616}
+.rn2{position:absolute;top:10px;right:12px;z-index:1;font:italic 900 30px 'Barlow Condensed';color:transparent;-webkit-text-stroke:1.5px var(--cy)}
+.opts{display:grid;gap:6px;margin-top:10px}
+.opt{display:flex;justify-content:space-between;align-items:center;border:1.5px solid currentColor;padding:9px 12px;font-size:13px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;transition:.2s}
+.opt b{font:400 13px 'Space Mono';text-transform:none}
+.opt:hover{background:var(--cy);color:var(--ink);border-color:var(--cy)}
+.note{margin-top:34px;font-size:13px;color:var(--g)}.radio .note{color:#A9A69E}
+.radio .pc .ct{font:italic 800 20px/1.05 'Barlow Condensed';text-transform:uppercase}
+.reveal{opacity:0;transform:translateY(18px);transition:.7s}.reveal.on{opacity:1;transform:none}
+</style>
+</head>
+<body>
+<div class="bar"><b>10% OFF</b> na primeira compra. Sua próxima história começa aqui.</div>
+<header><div class="wrap nav">
+<a class="logo" href="../index.html" aria-label="FULL GRID — início"><img src="../img/logo-dark.webp" alt="FULL GRID" width="77" height="38"></a>
+<nav class="menu" id="menu">
+<a href="../index.html#colecoes">Coleções</a><a href="../colecao/the-radio-collection.html">Radio Collection</a><a href="../colecao/holiday-run.html">Holiday Run</a><a href="../index.html#season01">Season 01</a><a href="../index.html#historia">Nossa história</a><a href="#ajuda">Ajuda</a>
+</nav>
+<a class="btn" href="../index.html#colecoes">Comprar →</a>
+<button class="burger" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+</div></header>
+
+<main id="topo"><section class="cpage"><div class="wrap">
+<p class="crumb"><a href="../index.html">Início</a> / <a href="../index.html#colecoes">Coleções</a> / Holiday Run</p>
+<div class="sh"><div><p class="eyebrow">Coleção</p><h1 class="h" style="font-size:clamp(46px,8vw,92px)">Holiday Run</h1></div><p>Clássicos que nunca saem de rota. Carros que viraram lenda, desenhados em traço técnico.</p></div>
+<div class="pgrid"><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22134/e699506cd1701880.png" alt="THE BEGINNING — P356 — FULL GRID" loading="lazy"></div><p class="ct">THE BEGINNING — P356</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22134-the-beginning-p356-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22166-the-beginning-p356-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22133/3087e44f43ac02c6.png" alt="QUIET ARRIVAL — M300 — FULL GRID" loading="lazy"></div><p class="ct">QUIET ARRIVAL — M300</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22133-quiet-arrival-m300-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22165-quiet-arrival-m300-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22132/ee453ff05a05342f.png" alt="THE OPEN ROAD — P911 — FULL GRID" loading="lazy"></div><p class="ct">THE OPEN ROAD — P911</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22132-the-open-road-p911-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22164-the-open-road-p911-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22131/d5f52b8aecf966f0.png" alt="THE ART OF MOTION — JE61 — FULL GRID" loading="lazy"></div><p class="ct">THE ART OF MOTION — JE61</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22131-the-art-of-motion-je61-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22163-the-art-of-motion-je61-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22130/d486563f9d8321e4.png" alt="THE LAST LAP — P917 — FULL GRID" loading="lazy"></div><p class="ct">THE LAST LAP — P917</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22130-the-last-lap-p917-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22162-the-last-lap-p917-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22129/5f74bc813dbabe37.png" alt="RALLY SPIRIT — LS74 — FULL GRID" loading="lazy"></div><p class="ct">RALLY SPIRIT — LS74</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22129-rally-spirit-ls74-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22161-rally-spirit-ls74-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22128/5fd4c1f3908fae48.png" alt="BEYOND THE BLUEPRINT — P959 — FULL GRID" loading="lazy"></div><p class="ct">BEYOND THE BLUEPRINT — P959</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22128-beyond-the-blueprint-p959-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22160-beyond-the-blueprint-p959-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div><div class="pc"><div class="ph"><img src="https://cdn.youdraw.com.br/store/801/products/22127/621a32e51e017a24.png" alt="THE COLLECTOR&#x27;S LINE — F250 — FULL GRID" loading="lazy"></div><p class="ct">THE COLLECTOR&#x27;S LINE — F250</p><p class="cs">Holiday Run</p><div class="opts"><a class="opt" href="https://youdraw.store/full-grid/produto/22127-the-collectors-line-f250-oversized" target="_blank" rel="noopener"><span>Oversized</span><b>R$ 159,90</b></a><a class="opt" href="https://youdraw.store/full-grid/produto/22159-the-collectors-line-f250-baby-look" target="_blank" rel="noopener"><span>Baby Look</span><b>R$ 119,90</b></a></div></div></div>
+<p class="note">Ao escolher o modelo, você vai para a página do produto na nossa loja para ver tamanhos, cores e finalizar a compra.</p>
+</div></section></main>
+
+<footer id="ajuda"><div class="wrap">
+<div class="ft">
+<div><img src="../img/logo-light.webp" alt="FULL GRID" width="96" height="47" style="height:46px;width:auto;margin-bottom:14px"><p>FULL GRID é streetwear brasileiro inspirado na cultura do automobilismo. Transformamos histórias e paixão por velocidade em peças autorais.</p></div>
+<div><h5>Loja</h5><ul><li><a href="../index.html#colecoes">Todas as coleções</a></li><li><a href="../colecao/the-radio-collection.html">The Radio Collection</a></li><li><a href="../colecao/holiday-run.html">Holiday Run</a></li><li><a href="https://youdraw.store/full-grid/rastreio" target="_blank" rel="noopener">Rastrear pedido</a></li></ul></div>
+<div><h5>Ajuda</h5><ul><li><a href="https://youdraw.store/full-grid/politicas/trocas" target="_blank" rel="noopener">Trocas e devoluções</a></li><li><a href="https://youdraw.store/full-grid/politicas/envio" target="_blank" rel="noopener">Prazos e frete</a></li><li><a href="https://youdraw.store/full-grid/politicas/privacidade" target="_blank" rel="noopener">Privacidade</a></li><li><a href="https://youdraw.store/full-grid/politicas/termos" target="_blank" rel="noopener">Termos de uso</a></li></ul></div>
+<div><h5>Contato</h5><ul><li><a href="mailto:fullgrid.suporte@gmail.com">fullgrid.suporte@gmail.com</a></li><li><a href="https://instagram.com/full.grid" target="_blank" rel="noopener">Instagram @full.grid</a></li></ul></div>
+</div>
+<div class="fb"><span>© 2026 FULL GRID · Joana Walfriede &amp; Rúbia Stela</span><span>Produção e envio: YouDraw</span></div>
+</div></footer>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('menu').classList.remove('open')));
+</script>
+</body>
+</html>
